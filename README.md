@@ -1,5 +1,5 @@
 # how to install and run in windows:
-- download [source-new.zip]
+- download [source-new.zip](source-new.zip)
 - mount exht4.vhdx
 - go to drive Diskshell
 - click to the `__init__.bat` if you have python
